@@ -1,5 +1,4 @@
 import { z } from "zod";
-
 export const createUserSchema = z.object({
   name: z
     .string({ error: "Name must be text, 1-255 characters" })
